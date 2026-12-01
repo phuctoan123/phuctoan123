@@ -1,22 +1,32 @@
-<div align="center">
+ <div align="center">
 
 # 👋 Hi, I'm Toan
 
-### Business Analyst · Technical Business Analyst · Machine Learning · Open Source
+### 💼 Sales Engineer · Website & Software Solutions · Business Analysis
 
 <p>
   <em>
-    Bridging <b>business needs</b>, <b>technology</b>, and <b>data</b> to build
-    practical solutions that create real value.
+    Bridging <b>Business Needs</b> and <b>Technology</b> through
+    digital solutions, software systems, and business process optimization.
   </em>
 </p>
 
+<br>
+
+<a href="https://www.phuctoanit.id.vn/" target="_blank">
+  <img src="https://img.shields.io/badge/🌐_MY_PORTFOLIO-EXPLORE_NOW-7C3AED?style=for-the-badge&labelColor=161B22" alt="Visit My Portfolio" />
+</a>
+
 <p>
-  <a href="https://your-portfolio-one.vercel.app/">
-    <img src="https://img.shields.io/badge/Portfolio-Visit-58A6FF?style=for-the-badge&logo=vercel&logoColor=white" />
-  </a>
+  <b>🚀 Explore my portfolio, projects, skills, and technology journey.</b>
+</p>
+
+<p>
   <a href="mailto:phuctoan4906@gmail.com">
-    <img src="https://img.shields.io/badge/Email-phuctoan4906%40gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white" />
+    <img src="https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white" />
+  </a>
+  <a href="https://github.com/phuctoan123">
+    <img src="https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github&logoColor=white" />
   </a>
 </p>
 
@@ -26,66 +36,97 @@
 
 ## 🧭 About Me
 
-I'm interested in the intersection of **Business, Technology, and Data**.
+I'm interested in the intersection of **Business, Technology, and Digital Transformation**.
 
-My focus is on understanding complex business problems, translating them into clear technical requirements, and working with technology to design practical solutions.
+My focus is on helping businesses identify operational challenges, understand their requirements, and find suitable technology solutions.
+
+I enjoy working with clients to explore business needs, consult website and software solutions, analyze system requirements, and coordinate with technical teams to turn ideas into practical products.
 
 ```text
-Business Problem
-       ↓
-Requirement Analysis
-       ↓
-System & Data Understanding
-       ↓
-Technical Solution
-       ↓
-Implementation
-       ↓
+Business Challenges
+        ↓
+Customer Needs Analysis
+        ↓
+Solution Consulting
+        ↓
+Technical & System Analysis
+        ↓
+Solution Proposal
+        ↓
+Implementation & Delivery
+        ↓
 Business Value
 ```
 
 ### What I'm focusing on
 
-| Area                     | Focus                                                      |
-| ------------------------ | ---------------------------------------------------------- |
-| 📊 **Business Analysis** | Requirements · Process Analysis · User Stories · Use Cases |
-| ⚙️ **Technical BA**      | System Analysis · APIs · Data Flow · Integration           |
-| 🤖 **Machine Learning**  | ML · NLP · LLMs · Recommendation Systems                   |
-| 🌐 **Open Source**       | Collaboration · Contributions · Developer Communities      |
+| Area | Focus |
+|---|---|
+| 💼 **Solution Consulting** | Customer Needs · Business Consulting · Solution Proposal |
+| 🌐 **Website Solutions** | Business Websites · E-commerce · Landing Pages · CMS |
+| ⚙️ **Management Software** | CRM · ERP · HRM · Inventory · Business Management |
+| 🤝 **Sales Engineering** | Technical Consulting · Product Demonstration · Solution Design |
+| 📊 **Business Analysis** | Requirements · Process Analysis · System Specifications |
+| 🤖 **Technology & AI** | AI Applications · Automation · Digital Transformation |
 
 ---
 
 ## 💼 Core Capabilities
 
+### 💼 Solution Consulting
+
+- Understanding customer business models and operational challenges
+- Consulting website and software solutions for businesses
+- Analyzing customer requirements and expectations
+- Identifying suitable technology products and services
+- Designing solution proposals based on business needs
+- Presenting technical solutions to customers
+- Supporting customers throughout the sales process
+- Building long-term customer relationships
+
+### 🌐 Website Solution Consulting
+
+- Corporate and business websites
+- E-commerce websites and online stores
+- Landing pages and product websites
+- Website UI/UX and customer experience
+- CMS and website content management
+- SEO-friendly website structures
+- Website performance and scalability
+- Third-party service and API integration
+
+### ⚙️ Business Management Software
+
+- Customer Relationship Management (CRM)
+- Enterprise Resource Planning (ERP)
+- Human Resource Management (HRM)
+- Inventory and Warehouse Management
+- Sales and Order Management
+- Business Process Automation
+- Data Management and Reporting
+- System Integration
+
+### 🤝 Sales Engineering
+
+- Understanding business and technical requirements
+- Translating customer needs into technical solutions
+- Preparing solution proposals and presentations
+- Product demonstrations and technical explanations
+- Evaluating technical feasibility
+- Coordinating with Developers, Designers, and QA
+- Supporting pre-sales and post-sales activities
+- Communicating between customers and technical teams
+
 ### 📊 Business Analysis
 
-* Business & stakeholder requirement analysis
-* Functional & non-functional requirements
-* Business process modeling and improvement
-* User stories & acceptance criteria
-* Use cases & functional specifications
-* Requirement documentation
-* Stakeholder communication
-
-### ⚙️ Technical Business Analysis
-
-* Translating business requirements into technical specifications
-* System & API analysis
-* Data flow and integration analysis
-* Understanding system architecture
-* Identifying technical constraints and dependencies
-* Working with Developers, QA, Product, and Stakeholders
-* Supporting solution design and implementation
-
-### 🤖 Machine Learning
-
-* Machine Learning fundamentals
-* Recommendation Systems
-* Natural Language Processing
-* Large Language Models
-* Retrieval-Augmented Generation
-* Data-driven problem solving
-* AI applications for business use cases
+- Business and stakeholder requirement analysis
+- Functional and non-functional requirements
+- Business process modeling and improvement
+- User stories and acceptance criteria
+- Use cases and functional specifications
+- System and API analysis
+- Data flow and integration analysis
+- Requirement documentation
 
 ---
 
@@ -93,50 +134,74 @@ Business Value
 
 <div align="center">
 
+### Web Development
+
+<img src="https://skillicons.dev/icons?i=html,css,scss,js,php,java" />
+
 ### Programming & Data
 
-<img src="https://skillicons.dev/icons?i=python,java,cpp" />
-
-### Machine Learning
-
-<img src="https://skillicons.dev/icons?i=pytorch,tensorflow" />
+<img src="https://skillicons.dev/icons?i=python,mysql,postgres" />
 
 ### Engineering & Infrastructure
 
 <img src="https://skillicons.dev/icons?i=docker,linux,git,github" />
 
-### Development
+### Development Tools
 
-<img src="https://skillicons.dev/icons?i=vscode" />
+<img src="https://skillicons.dev/icons?i=vscode,postman" />
 
 </div>
 
 ---
 
-## 🚀 Featured Project
+## 🚀 Featured Projects
 
-<div align="center">
+### 🌐 Business Website Solutions
 
-### 🧠 Neural Collaborative Filtering
+**Website Development · UI/UX · Business Digitalization**
 
-**Deep Learning · Recommendation System · Personalized Recommendation**
+Exploring and developing website solutions that help businesses establish their online presence, showcase products, and generate customer leads.
 
-</div>
+#### Key Areas
 
-A recommendation system project exploring how deep learning and embedding-based approaches can be used to generate personalized recommendations.
+- Corporate website development
+- Product and service presentation
+- Landing page design
+- Customer inquiry and lead generation
+- Responsive UI/UX
+- Website performance and SEO
+- Contact forms and third-party integrations
 
-#### 🔍 Key Areas
+### ⚙️ Business Management Systems
 
-* Neural Collaborative Filtering architecture
-* User & item embeddings
-* Recommendation pipeline
-* Model training & evaluation
-* Data preprocessing
-* Research-oriented experimentation
+**CRM · ERP · Business Process Automation**
 
-#### 💡 What this project demonstrates
+Exploring open-source business management platforms and developing customized solutions to improve business operations.
 
-> Combining **business understanding + data + machine learning** to solve real-world recommendation problems.
+#### Key Areas
+
+- Customer management (CRM)
+- Sales and order management
+- Inventory management
+- Workflow automation
+- Data management and reporting
+- API integration
+- System customization
+
+### 🤖 AI-Powered Business Solutions
+
+**AI · Automation · Business Applications**
+
+Exploring how AI and automation can improve business productivity and enhance customer experiences.
+
+#### Key Areas
+
+- AI-powered customer support
+- AI Agent integration
+- Business workflow automation
+- Intelligent data processing
+- CRM automation
+- AI-assisted business operations
 
 ---
 
@@ -144,13 +209,14 @@ A recommendation system project exploring how deep learning and embedding-based 
 
 <div align="center">
 
-|    Business & Product    |        Technology       |        AI & Data       |
-| :----------------------: | :---------------------: | :--------------------: |
-|     Business Analysis    |     System Analysis     |    Machine Learning    |
-| Requirements Engineering |     API Integration     |           NLP          |
-|    Process Improvement   |        Data Flow        |          LLMs          |
-|       User Stories       |       Architecture      |           RAG          |
-|  Stakeholder Management  | Technical Documentation | Recommendation Systems |
+| Business & Sales | Software Solutions | Technology |
+|:---:|:---:|:---:|
+| Solution Consulting | Website Development | Web Technologies |
+| Customer Needs Analysis | CRM & ERP | API Integration |
+| Sales Engineering | Business Management | System Architecture |
+| Pre-sales & Post-sales | E-commerce | Database |
+| Business Analysis | Process Automation | AI & LLMs |
+| Digital Transformation | Software Integration | Open Source |
 
 </div>
 
@@ -196,48 +262,63 @@ A recommendation system project exploring how deep learning and embedding-based 
 
 ---
 
-## 🎯 Current Direction
+## 🎯 My Approach
 
 ```text
-                 BUSINESS
-                    │
-                    ▼
-          ┌──────────────────┐
-          │ Business Analysis │
-          └────────┬─────────┘
-                   │
-                   ▼
-        ┌─────────────────────┐
-        │   Technical BA      │
-        │ System · API · Data │
-        └─────────┬───────────┘
-                  │
-                  ▼
-        ┌─────────────────────┐
-        │ Machine Learning    │
-        │ AI · NLP · LLM · RAG│
-        └─────────┬───────────┘
-                  │
-                  ▼
-        ┌─────────────────────┐
-        │ Practical Solutions │
-        │    & Open Source    │
-        └─────────────────────┘
+                  BUSINESS
+                     │
+                     ▼
+           ┌───────────────────┐
+           │ Customer Needs    │
+           │ & Business Goals  │
+           └─────────┬─────────┘
+                     │
+                     ▼
+           ┌───────────────────┐
+           │ Solution Consulting│
+           │ Website · Software│
+           └─────────┬─────────┘
+                     │
+                     ▼
+           ┌───────────────────┐
+           │ Technical Analysis│
+           │ System · API · Data│
+           └─────────┬─────────┘
+                     │
+                     ▼
+           ┌───────────────────┐
+           │ Solution Design   │
+           │ Proposal & Demo   │
+           └─────────┬─────────┘
+                     │
+                     ▼
+           ┌───────────────────┐
+           │ Implementation    │
+           │ & Delivery        │
+           └─────────┬─────────┘
+                     │
+                     ▼
+           ┌───────────────────┐
+           │ Business Value    │
+           └───────────────────┘
 ```
 
-> **Understanding the problem → Designing the solution → Building technology → Creating value**
+> **Understand the business → Identify the needs → Design the solution → Deliver technology → Create value.**
 
 ---
 
-## 🌱 Open Source
+## 🌱 Open Source & Continuous Learning
 
-I believe that building in public and contributing to open-source projects are great ways to:
+I believe that open-source projects are valuable opportunities to understand how real-world software products are designed, developed, and maintained.
 
-* Learn from experienced developers
-* Share knowledge and practical solutions
-* Improve engineering practices
-* Collaborate with the developer community
-* Turn ideas into reusable tools
+I'm interested in:
+
+- Exploring open-source CRM and ERP platforms
+- Studying website and e-commerce architectures
+- Customizing software for business requirements
+- Exploring AI Agents for business automation
+- Learning system integration and API development
+- Building practical projects and sharing knowledge
 
 ---
 
@@ -245,22 +326,24 @@ I believe that building in public and contributing to open-source projects are g
 
 <div align="center">
 
+### 🌐 Explore My Personal Portfolio
+
+<a href="https://www.phuctoanit.id.vn/" target="_blank">
+  <img src="https://img.shields.io/badge/VISIT_MY_PORTFOLIO-phuctoanit.id.vn-7C3AED?style=for-the-badge&logo=vercel&logoColor=white" alt="Visit Portfolio" />
+</a>
+
+<br><br>
+
 <a href="mailto:phuctoan4906@gmail.com">
-<img src="https://img.shields.io/badge/Email-phuctoan4906%40gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white" />
+  <img src="https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white" />
 </a>
 
-<a href="https://your-portfolio-one.vercel.app/">
-<img src="https://img.shields.io/badge/Portfolio-58A6FF?style=for-the-badge&logo=vercel&logoColor=white" />
+<a href="https://github.com/phuctoan123">
+  <img src="https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github&logoColor=white" />
 </a>
 
-</div>
+<br><br>
 
-<br>
-
-<div align="center">
-
-### 💭
-
-<i>"Turning business needs into technical solutions that create real value."</i>
+<i>"Understanding business needs, engineering the right solutions, and creating real value through technology."</i>
 
 </div>
